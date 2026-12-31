@@ -1,8 +1,9 @@
 # GLOWY PURPLE STARS
 A site skin for [ao3](https://archiveofourown.org)
 
-Based off Glowy-Dark-Mode-site-skin by memorizingthedigitsofpi, with Additional assets and inspiration from: [Teal skin with stars](https://archiveofourown.org/chapters/116426911) by [tealtiam](https://archiveofourown.org/users/tealtiam/pseuds/tealtiam) and [neos](https://github.com/ZerafinaCSS/neos) by [ZerafinaCSS](https://tumblr.com/zerafinacss)
+Based off Glowy-Dark-Mode-site-skin by memorizingthedigitsofpi, with Additional assets and inspiration from: [Teal skin with stars](https://archiveofourown.org/chapters/116426911) by [tealtiam](https://archiveofourown.org/users/tealtiam/pseuds/tealtiam) and [neos](https://archiveofourown.org/works/65849527) by [ZerafinaCSS](https://tumblr.com/zerafinacss)
 
+I also recommend using Zerafina’s [Replace the AO3 Icons 2.0](https://archiveofourown.org/works/57331222) in berry/reversi along with this skin.
 
 # CREATING A NEW SITE SKIN
 
@@ -20,5 +21,17 @@ In order to create a site skin, you need to have an AO3 account and you need to 
 
 # IMAGES
 
-![image](images/IMG_1828.png)
-![image](images/IMG_1829.png)
+<details open>
+  <summary>Mobile:</summary>
+  
+  ![image](images/IMG_1828.png)
+  ![image](images/IMG_1840.png)
+  
+</details>
+
+<details>
+  <summary>With Zerafina’s Icons in berry/reversi</summary>
+  
+  ![image](images/IMG_1829.png)
+  
+</details>
