@@ -25,7 +25,7 @@ In order to create a site skin, you need to have an AO3 account and you need to 
   <summary>Mobile:</summary>
   
   ![image](images/IMG_1828.png)
-  ![image](images/IMG_1840.png)
+  ![image](images/IMG_1840.jpeg)
   
 </details>
 
