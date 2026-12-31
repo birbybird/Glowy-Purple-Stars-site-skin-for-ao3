@@ -1,0 +1,479 @@
+.site-skin-metadata {
+  content: "==================================================
+
+  - Skin:            Glowy Purple Stars
+  - Modified by:     birdybird [https://github.com/birbybird]
+  - Based off:       Glowy-Dark-Mode-site-skin by memorizingthedigitsofpi [https://memorizingthedigitsofpi.tumblr.com/]
+  - Additional assets and inspiration from: Teal skin with stars by tealtiam [https://archiveofourown.org/chapters/116426911] and neos by ZerafinaCSS [https://tumblr.com/zerafinacss]
+  - Instructions:    https://github.com/birbybird/Glowy-Dark-Mode-site-skin#creating-a-new-site-skin 
+  - Repository:      https://github.com/memorizingthedigitsofpi/Glowy-Dark-Mode-site-skin 
+  - License:         MIT
+  - Updated:         2026-Dec-31 
+  ==========================================================";
+}
+
+
+:root {
+
+  color-scheme:          dark;                     /* which system color scheme an (unstyleable) element should render with */
+
+
+/*    >========== COLOUR VARIABLES ==========<
+      change these to easily adjust colours through the skin
+colour pallet: https://coolors.co/11121b-22242a-decae3-a08fc0-352a4c-c8a2ce */
+
+  --darkest_colour: #11121b;      /* some header elements, buttons, menus, and some text */
+  --bg_colour: #22242a;      /* main background colour */
+  --txt_colour: #decae3;      /* main text colour, borders, and other minor elements */
+  --link_colour: #a08fc0;      /* links and button text */
+  --accent_colour: #352a4c;      /* background of footer and some buttons */
+  --visited_colour: #c8a2ce;      /* visited links */
+}
+
+#outer,
+.javascript,
+.statistics .index li:nth-of-type(even),
+#tos_prompt,
+.nomination dt {
+  background: var(--bg_colour);
+}
+
+#header {
+  background-image: url("https://64.media.tumblr.com/bcdd33bea2cdae93090b6d61d552aa8e/87dea45290bf3c9b-bc/s500x750/93fb61ee884c7c1c65911b67e9945cf13d1539ca.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  background-color: var(--bg_colour);
+}
+
+#header .heading {
+  height: 15em;
+}
+
+#header .primary {
+  background: var(--darkest_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+#header .logo,
+#header .heading sup {
+  visibility: hidden;
+}
+
+#header .heading a {
+  color: var(--txt_colour);
+  text-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+.event .userstuff {
+  background: var(--accent_colour);
+  border: 1px solid var(--txt_colour);
+}
+
+#outer.wrapper,
+.filtering .filters #leave_filters {
+  background: var(--bg_colour);
+  color: var(--txt_colour);
+}
+
+#main a {
+  color: var(--link_colour);
+}
+
+#main {
+  background: url(https://gielxen.neocities.org/img/ao3.gif);
+}
+
+#greeting a.dropdown-toggle,
+#header .actions a {
+  color: var(--txt_colour) !important;
+  text-shadow: 0px 0px 3px var(--bg_colour);
+}
+
+#greeting .menu,
+#header .dropdown .menu,
+#header .dropdown:hover a {
+  background: var(--darkest_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+span.submit.actions input.button {
+  display: none;
+}
+
+#greeting img.icon {
+  display: none;
+}
+
+#header #search .text,
+.search [role="tooltip"] {
+  background: var(--darkest_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+  color: var(--txt_colour) !important;
+  border: 1px solid var(--darkest_colour);
+}
+
+form.search input[type=text],
+form.search input[type=submit],
+.autocomplete div.dropdown ul {
+  background: var(--darkest_colour) !important;
+  border: none;
+  box-shadow: 0px 0px 10px var(--txt_colour);
+  color: var(--txt_colour);
+  display: block;
+}
+
+#header #search .text {
+  width: 7em;
+}
+
+.notice,
+.comment_notice,
+.kudos_notice,
+ul.notes,
+.caution,
+.error,
+.comment_error,
+.kudos_error,
+.alert.flash {
+  background: var(--txt_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour) !important;
+  color: var(--darkest_colour);
+  border: none;
+}
+
+.notice a,
+.comment_notice a,
+.kudos_notice a,
+ul.notes a,
+.caution a,
+.error a,
+.comment_error a,
+.kudos_error a,
+.alert.flash a {
+  color: var(--accent_colour);
+  font-weight: bold;
+}
+
+.splash .module h3 {
+  color: var(--txt_colour);
+  border-bottom: 2px solid var(--txt_colour);
+}
+
+.splash .favorite li:nth-of-type(2n+1) a {
+  background: var(--txt_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+  color: var(--darkest_colour);
+  font-weight: bold;
+  font-variant: small-caps;
+}
+
+.splash .favorite li:nth-of-type(2n+2) a {
+  color: var(--txt_colour);
+  font-weight: bold;
+  font-variant: small-caps;
+  font-size: 110%;
+}
+
+.splash .favorite li:nth-of-type(2n+1) a:hover,
+.splash .favorite li:nth-of-type(2n+2) a:hover {
+  color: var(--txt_colour);
+  font-weight: bold;
+  font-variant: small-caps;
+  background: var(--accent_colour);
+}
+
+#footer {
+  background: var(--accent_colour);
+  color: var(--txt_colour);
+  border-top: 3px solid var(--txt_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+#footer a,
+#footer .heading {
+  color: var(--txt_colour);
+}
+
+.actions a,
+.actions a:focus,
+.actions input:focus,
+.action:focus,
+.actions button,
+.actions li input,
+.actions li input[type="submit"],
+input[type="submit"],
+.actions li label,
+ul.navigation.actions li a,
+.action:link,
+.actions a:link {
+  background: var(--accent_colour);
+  border: 1px solid var(--txt_colour);
+  color: var(--txt_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+  border-radius: 5px;
+}
+
+.current,
+#dashboard .current {
+  background: var(--txt_colour) !important;
+  color: var(--darkest_colour) !important;
+  box-shadow: 0px 0px 10px var(--txt_colour) !important;
+  border-radius: 5px;
+}
+
+#dashboard.own {
+  border-top: 5px solid var(--txt_colour);
+  border-bottom: 5px solid var(--txt_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+#dashboard a:hover {
+  background: var(--txt_colour);
+  color: #000 !important;
+}
+
+#dashboard a {
+  color: var(--txt_colour);
+}
+
+dl.meta {
+  border: 1px solid var(--txt_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+.listbox .index {
+  background: var(--darkest_colour);
+}
+
+.listbox,
+fieldset fieldset.listbox {
+  background: var(--txt_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+form dl,
+fieldset,
+fieldset fieldset,
+fieldset fieldset fieldset,
+fieldset fieldset dl dl,
+dd.hideme,
+form blockquote.userstuff,
+input,
+select,
+select:focus,
+textarea,
+span.symbol.question,
+.own {
+  background: var(--darkest_colour) !important;
+  color: var(--txt_colour) !important;
+  border: 1px solid var(--txt_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+.autocomplete li.added,
+.post .meta dd ul li.added,
+label,
+label.required {
+  color: var(--txt_colour);
+}
+
+span.delete {
+  background: var(--txt_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+span.delete a {
+  color: var(--darkest_colour) !important;
+  font-weight: bold;
+}
+
+.ui-sortable li,
+.dynamic form,
+div.dynamic {
+  background: var(--darkest_colour);
+  border: 1px solid var(--darkest_colour);
+}
+
+.dropdown {
+  background: var(--darkest_colour);
+}
+
+form.verbose legend,
+.verbose form legend {
+  background: var(--txt_colour);
+  color: var(--darkest_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+li.blurb {
+  border: 1px solid var(--txt_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+.draft {
+  background: var(--darkest_colour);
+  color: var(--txt_colour);
+  border: 2px dashed var(--txt_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+.draft .wrapper {
+  background: var(--darkest_colour);
+  border: 1px solid var(--txt_colour);
+}
+
+#header h2 {
+  background: var(--txt_colour) !important;
+  color: var(--darkest_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+#stat_chart svg {
+  filter: invert(90%) sepia(150%) brightness(60%) hue-rotate(60deg) saturate(120%);
+}
+
+.reading h4.viewed,
+dl.index dd,
+table,
+th,
+dt.child {
+  background: var(--darkest_colour);
+}
+
+#modal,
+span.replied {
+  background: var(--darkest_colour);
+  color: var(--txt_colour);
+  border: 2px solid var(--txt_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+h4.heading.byline {
+  background: var(--txt_colour);
+  color: var(--darkest_colour);
+}
+
+li.comment {
+  border: 1px solid var(--txt_colour);
+}
+
+.comment div.icon {
+  border-bottom: 5px solid var(--txt_colour);
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+.thread .even {
+  background: var(--accent_colour);
+}
+
+.unread {
+  background: var(--darkest_colour);
+  border: 5px dashed var(--txt_colour) !important;
+}
+
+span.unread {
+  background: var(--txt_colour);
+  color: var(--darkest_colour);
+}
+
+span.indicator::before {
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+.warnings .tag,
+.work .warning a.tag,
+dd.warning.tags a {
+  border: 1px solid var(--txt_colour);
+  border-radius: 5px;
+  background: var(--txt_colour);
+  padding-left: 2px;
+  padding-right: 2px;
+  box-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+.relationships .tag,
+.work .relationships a.tag,
+dd.relationship.tags a {
+  background: none;
+  color: var(--txt_colour) !important;
+  font-weight: bold;
+  text-shadow: 0px 0px 10px var(--txt_colour);
+}
+
+.filters .expander {
+  background: url("https://64.media.tumblr.com/3c89981f933f9f57157d6dcec6fd85a7/94c6737c6db9ad60-e5/s1280x1920/f7557e617a5439c506721bd326580a0cb4c1f8d8.png") left center no-repeat;
+  color: var(--txt_colour) !important;
+  font-weight: bold;
+}
+
+.filters .expanded .expander {
+  background: url("https://64.media.tumblr.com/dab095a2fd9387bc1e0c57747ba6b13f/94c6737c6db9ad60-ad/s1280x1920/c1a4e14e0565cdcac5d3e20bebac3ab440f2d607.png") left center no-repeat;
+}
+
+span.rating-general-audience.rating,
+span.category-gen.category,
+span.complete-yes.iswip {
+  filter: saturate(70%) contrast(70%) brightness(120%);
+}
+
+span.rating-teen.rating {
+  filter: saturate(80%) contrast(80%) brightness(120%);
+}
+
+span.category-slash.category {
+  filter: saturate(70%) contrast(70%) brightness(120%);
+}
+
+span.category-het.category {
+  filter: saturate(70%) contrast(70%) brightness(120%);
+}
+
+span.category-multi.category {
+  filter: saturate(70%) contrast(70%) brightness(120%);
+}
+
+span.rating-mature.rating,
+span.warning-choosenotto.warnings {
+  filter: saturate(80%) contrast(80%) brightness(120%);
+}
+
+span.rating-notrated.rating,
+span.category-none.category,
+span.warning-no.warnings {
+  filter: brightness(20%) sepia(20%);
+}
+
+span.rating-explicit.rating,
+span.category-femslash.category,
+span.warning-yes.warnings,
+span.complete-no.iswip {
+  filter: saturate(80%) contrast(70%) brightness(120%);
+}
+
+.blurb h4 a:visited {
+  color: var(--visited_colour) !important;
+}
+
+#main a:hover {
+  background: var(--txt_colour);
+  color: #000;
+}
+
+.statistics .index li:nth-of-type(2n) {
+  background: transparent;
+}
+
+.blurb ul.required-tags li span,
+.bookmark .status span:not(.status .private),
+#symbols-key dl img,
+#bookmark-symbols-key img {
+  border-radius: 0.25em;
+}
+
+.icon,
+.icon img,
+.comment div.icon {
+  border: none;
+  border-radius: 0.25em;
+}
