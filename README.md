@@ -1,3 +1,9 @@
+# GLOWY PURPLE STARS
+A site skin for [ao3](https://archiveofourown.org)
+
+Based off Glowy-Dark-Mode-site-skin by memorizingthedigitsofpi, with Additional assets and inspiration from: [Teal skin with stars](https://archiveofourown.org/chapters/116426911) by [tealtiam](https://archiveofourown.org/users/tealtiam/pseuds/tealtiam) and [neos](https://github.com/ZerafinaCSS/neos) by [ZerafinaCSS](https://tumblr.com/zerafinacss)
+
+
 # CREATING A NEW SITE SKIN
 
 In order to create a site skin, you need to have an AO3 account and you need to be logged in.
