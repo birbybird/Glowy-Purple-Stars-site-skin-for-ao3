@@ -14,5 +14,5 @@ In order to create a site skin, you need to have an AO3 account and you need to 
 
 # IMAGES
 
-![image](https://github.com/user-attachments/assets/06fb3bb9-d6bb-4f82-94d5-a033231c8914)
-![image](https://github.com/user-attachments/assets/87ba93d9-78c0-418c-9580-cd9c51453102)
+![image](images/IMG_1828.png)
+![image](images/IMG_1829.png)
