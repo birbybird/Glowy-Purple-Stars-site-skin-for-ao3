@@ -1,14 +1,14 @@
 .site-skin-metadata {
   content: "==================================================
 
-  - Skin:            Glowy Purple Stars
+  - Skin:                Glowy Purple Stars
   - Modified by:     birdybird [https://github.com/birbybird]
-  - Based off:       Glowy-Dark-Mode-site-skin by memorizingthedigitsofpi [https://memorizingthedigitsofpi.tumblr.com/]
+  - Based off:        Glowy-Dark-Mode-site-skin by memorizingthedigitsofpi [https://memorizingthedigitsofpi.tumblr.com/]
   - Additional assets and inspiration from: Teal skin with stars by tealtiam [https://archiveofourown.org/chapters/116426911] and neos by ZerafinaCSS [https://tumblr.com/zerafinacss]
-  - Instructions:    https://github.com/birbybird/Glowy-Dark-Mode-site-skin#creating-a-new-site-skin 
+  - Instructions:     https://github.com/birbybird/Glowy-Dark-Mode-site-skin#creating-a-new-site-skin 
   - Repository:      https://github.com/memorizingthedigitsofpi/Glowy-Dark-Mode-site-skin 
-  - License:         MIT
-  - Updated:         2026-Dec-31 
+  - License:           MIT
+  - Updated:          2026-Dec-31 
   ==========================================================";
 }
 
@@ -38,14 +38,30 @@ colour pallet: https://coolors.co/11121b-22242a-decae3-a08fc0-352a4c-c8a2ce */
   background: var(--bg_colour);
 }
 
+/* headings font family */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.heading {
+  font-size: 1.5em;
+  font-family: "Trebuchet MS", Verdana, Helvetica, "Lucida Sans", Arial, sans-serif, "GNU Unifont";
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+
 #header {
-  background-image: url("https://64.media.tumblr.com/bcdd33bea2cdae93090b6d61d552aa8e/87dea45290bf3c9b-bc/s500x750/93fb61ee884c7c1c65911b67e9945cf13d1539ca.jpg");
+  background-image: url("https://64.media.tumblr.com/bcdd33bea2cdae93090b6d61d552aa8e/87dea45290bf3c9b-bc/s500x750/93fb61ee884c7c1c65911b67e9945cf13d1539ca.jpg"); /* header image */
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center center;
   background-color: var(--bg_colour);
 }
 
+/* header image height */
 #header .heading {
   height: 15em;
 }
@@ -62,6 +78,8 @@ colour pallet: https://coolors.co/11121b-22242a-decae3-a08fc0-352a4c-c8a2ce */
 
 #header .heading a {
   color: var(--txt_colour);
+  font-weight: 700; /* make text bold */
+  font-size: 2em;
   text-shadow: 0px 0px 10px var(--txt_colour);
 }
 
@@ -81,7 +99,7 @@ colour pallet: https://coolors.co/11121b-22242a-decae3-a08fc0-352a4c-c8a2ce */
 }
 
 #main {
-  background: url(https://gielxen.neocities.org/img/ao3.gif);
+  background: url(https://64.media.tumblr.com/242cd4fae083dc1a0fff49403e9fa7d8/d28a84fcbd33af33-91/s500x750/88891308eb25098f630107ca2d94caaadaad9d84.png); /* background image */
 }
 
 #greeting a.dropdown-toggle,
@@ -165,13 +183,13 @@ ul.notes a,
   box-shadow: 0px 0px 10px var(--txt_colour);
   color: var(--darkest_colour);
   font-weight: bold;
-  font-variant: small-caps;
+  font-variant: caps;
 }
 
 .splash .favorite li:nth-of-type(2n+2) a {
   color: var(--txt_colour);
   font-weight: bold;
-  font-variant: small-caps;
+  font-variant: caps;
   font-size: 110%;
 }
 
@@ -179,7 +197,7 @@ ul.notes a,
 .splash .favorite li:nth-of-type(2n+2) a:hover {
   color: var(--txt_colour);
   font-weight: bold;
-  font-variant: small-caps;
+  font-variant: caps;
   background: var(--accent_colour);
 }
 
@@ -220,6 +238,7 @@ ul.navigation.actions li a,
   color: var(--darkest_colour) !important;
   box-shadow: 0px 0px 10px var(--txt_colour) !important;
   border-radius: 5px;
+  border: 1px solid var(--txt_colour);
 }
 
 #dashboard.own {
@@ -302,8 +321,10 @@ div.dynamic {
 form.verbose legend,
 .verbose form legend {
   background: var(--txt_colour);
-  color: var(--darkest_colour);
+  border: 1px solid var(--txt_colour);
   box-shadow: 0px 0px 10px var(--txt_colour);
+  color: var(--darkest_colour);
+  font-weight: 700; /* make text bold */
 }
 
 li.blurb {
